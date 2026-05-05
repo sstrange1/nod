@@ -1,0 +1,26 @@
+[
+    { 
+        "id": 1, 
+        "name": "John Doe", 
+        "designation": "Software Engineer", 
+        "department": "Engineering", 
+        "salary": "$90,000", 
+        "image": "https://img.png" 
+    },
+    { 
+        "id": 2, 
+        "name": "Jane Smith", 
+        "designation": "Product Manager", 
+        "department": "Product", 
+        "salary": "$110,000", 
+        "image": "https://img.png" 
+    },
+    { 
+        "id": 3, 
+        "name": "Mike Johnson", 
+        "designation": "HR Specialist", 
+        "department": "Human Resources", 
+        "salary": "$65,000", 
+        "image": "https://img.png" 
+    }
+]

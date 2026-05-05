@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Tosif",
+        "email": "tosif@gmail.com",
+        "city": "Mumbai"
+    },
+    {
+        "name": "Prince",
+        "email": "prince@gmail.com",
+        "city": "Pune"
+    },
+    {
+        "name": "Rahul",
+        "email": "rahul@gmail.com",
+        "city": "Delhi"
+    },
+    {
+        "name": "Amit",
+        "email": "amit@gmail.com",
+        "city": "Bangalore"
+    },
+    {
+        "name": "Sneha",
+        "email": "sneha@gmail.com",
+        "city": "Chennai"
+    }
+]

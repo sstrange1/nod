@@ -1,0 +1,7 @@
+[
+    { "id": 1, "name": "Wireless Mouse", "price": 25.99, "image": "https://img.png" },
+    { "id": 2, "name": "Gaming Keyboard", "price": 75.50, "image": "https://img.png" },
+    { "id": 3, "name": "HD Monitor", "price": 199.99, "image": "https://img.png" },
+    { "id": 4, "name": "Webcam 1080p", "price": 45.00, "image": "https://img.png" },
+    { "id": 5, "name": "USB-C Hub", "price": 30.00, "image": "https://img.png" }
+]
